@@ -164,3 +164,5 @@ Dummy video device (0x0000) (platform:v4l2loopback-000):
         /dev/video0
 ```
 
+# Ecrire et lire la webcam virtuelle
+
